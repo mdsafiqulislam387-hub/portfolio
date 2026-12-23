@@ -624,7 +624,7 @@
       }
     }, { once: true });
 
-    img.src = 'assets/portrait.jpg';
+    img.src = 'assets/portrait.jpg?v=2';
   })();
 
   /* ---------------------------------------------------------
