@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MD Safiqul Islam — Web &amp; App Developer</title>
+  <meta name="description" content="MD Safiqul Islam — Web & App Developer and multi-skilled digital creator from Bangladesh. Responsive websites, Android apps, games, UI/UX, motion design and AI automation.">
+  <meta name="theme-color" content="#140611">
+  <meta name="color-scheme" content="dark">
+  <meta name="author" content="MD Safiqul Islam">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MD Safiqul Islam — Web & App Developer">
+  <meta property="og:description" content="Websites, Android apps, games and creative digital experiences from Bangladesh.">
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MD Safiqul Islam — Web & App Developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MD Safiqul Islam — Web & App Developer">
+  <meta name="twitter:description" content="Websites, Android apps, games and creative digital experiences from Bangladesh.">
+  <meta name="twitter:image" content="assets/og.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23140611'/%3E%3Ctext x='32' y='44' font-family='Helvetica,Arial,sans-serif' font-size='34' font-weight='700' fill='%23ff5a1f' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,300..600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="frames/ezgif-frame-001.jpg">
+  <link rel="preload" as="image" href="assets/portrait.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript>
+    <style>
+      .nav__links { display: flex !important; }
+      .nav__toggle { display: none !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        if (!document.documentElement.dataset.enhanced) {
+          document.documentElement.classList.add('reveal-static');
+        }
+      }, 1500);
+    });
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "MD Safiqul Islam",
+    "jobTitle": "Web & App Developer",
+    "description": "Web and app developer, and multi-skilled digital creator from Bangladesh.",
+    "email": "mdsafiqulislam387@gmail.com",
+    "telephone": "+8809638944108",
+    "address": { "@type": "PostalAddress", "addressCountry": "BD" },
+    "knowsAbout": ["Web Development", "Android App Development", "Game Development", "UI/UX Design", "Motion Graphics", "AI Tools", "Automation"],
+    "sameAs": [
+      "https://www.facebook.com/muhammadsafiqulislamriyad",
+      "https://www.instagram.com/muhammadsafiqulislamriyad",
+      "https://x.com/sksafik2486",
+      "https://t.me/sksafik",
+      "https://www.youtube.com/@MdSafiqulIslam-t6b"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Scroll-driven portrait canvas background -->
+  <div class="ambient" aria-hidden="true">
+    <canvas id="scroll-stage"></canvas>
+    <div class="ambient__scrim"></div>
+    <div class="ambient__grain"></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-telemetry" aria-hidden="true">
+    <span class="scroll-telemetry__dot"></span>
+    <span id="frame-readout">001 / 300</span>
+  </div>
+
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav wrap" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="MD Safiqul Islam — home">
+        <span class="brand__mark" aria-hidden="true">SI</span>
+        <span class="brand__text">MD Safiqul Islam<small>Web &amp; App Developer</small></span>
+      </a>
+
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#build">Build</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <a class="nav__cta" href="#contact">
+          Let's talk
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button type="button" class="nav__toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" inert>
+    <nav aria-label="Mobile">
+      <a href="#about"><span>01</span> About</a>
+      <a href="#build"><span>02</span> What I build</a>
+      <a href="#skills"><span>03</span> Skills</a>
+      <a href="#contact"><span>04</span> Contact</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a href="mailto:mdsafiqulislam387@gmail.com">mdsafiqulislam387@gmail.com</a>
+      <div class="socials socials--pills">
+        <a class="social-pill social-pill--fb" href="https://www.facebook.com/muhammadsafiqulislamriyad" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+          <span>Facebook</span>
+        </a>
+        <a class="social-pill social-pill--tg" href="https://t.me/sksafik" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5 3.5 11.8c-.7.3-.7 1.3 0 1.5l4.4 1.5 1.7 5c.2.6 1 .7 1.4.2l2.4-2.5 4.4 3.2c.6.4 1.4.1 1.6-.6L22 6.2c.2-.9-.2-1.5-1-1.2z"/></svg>
+          <span>Telegram</span>
+        </a>
+        <a class="social-pill social-pill--yt" href="https://www.youtube.com/@MdSafiqulIslam-t6b" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5 3-5 3z"/></svg>
+          <span>YouTube</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="status" data-reveal>
+            <span class="status__dot" aria-hidden="true"></span>
+            <span>Available for freelance work</span>
+            <span class="status__sep" aria-hidden="true">/</span>
+            <span class="status__time"><span data-clock>--:--</span> Dhaka</span>
+          </p>
+
+          <h1 class="hero__title">
+            <span class="hero__line" data-reveal style="--d: 60ms">Turning ideas</span>
+            <span class="hero__line" data-reveal style="--d: 120ms">into working <em>products.</em></span>
+          </h1>
+
+          <p class="hero__lead" data-reveal style="--d: 200ms">
+            I'm MD Safiqul Islam — a Web &amp; App Developer from Bangladesh. I design
+            and build responsive websites, Android apps, games and creative digital
+            experiences that are simple to use and satisfying to look at.
+          </p>
+
+          <div class="hero__actions" data-reveal style="--d: 260ms">
+            <a class="btn btn--primary" href="#build" data-magnetic>
+              See what I build
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Start a project</a>
+          </div>
+
+          <dl class="stats" data-reveal style="--d: 320ms">
+            <div class="stats__item">
+              <dt>Building since</dt>
+              <dd>2023</dd>
+            </div>
+            <div class="stats__item">
+              <dt>Skills in the toolbox</dt>
+              <dd><span data-count="18">18</span><span class="stats__suffix">+</span></dd>
+            </div>
+            <div class="stats__item">
+              <dt>Ways I can help</dt>
+              <dd><span data-count="6">6</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero__card" data-reveal style="--d: 380ms" aria-label="Current focus">
+          <div class="hero__card-top">
+            <span class="hero__card-label">Current focus</span>
+            <span class="hero__card-live" aria-hidden="true">LIVE</span>
+          </div>
+          <ul class="focus">
+            <li><span>01</span> Responsive websites &amp; web apps</li>
+            <li><span>02</span> Android apps, games &amp; interaction</li>
+            <li><span>03</span> AI tools, automation &amp; creative design</li>
+          </ul>
+          <div class="hero__card-foot">
+            <span>Based in Bangladesh</span>
+            <span>Working worldwide</span>
+          </div>
+          <p class="hero__signature">Learn • Create • Innovate • Grow</p>
+        </aside>
+      </div>
+
+      <a class="scroll-cue" href="#build" aria-label="Scroll to what I build">
+        <span>Scroll</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Web Development <i>✳</i> Android Apps <i>✳</i> Game Development <i>✳</i> UI/UX <i>✳</i> Motion Graphics <i>✳</i> AI &amp; Automation <i>✳</i></span>
+        <span>Web Development <i>✳</i> Android Apps <i>✳</i> Game Development <i>✳</i> UI/UX <i>✳</i> Motion Graphics <i>✳</i> AI &amp; Automation <i>✳</i></span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="wrap about__grid">
+        <div class="about__art" data-reveal>
+          <div class="about__portrait">
+            <div class="about__ring about__ring--1"></div>
+            <div class="about__ring about__ring--2"></div>
+            <div class="about__monogram">SI</div>
+            <span class="about__badge">Open to<br>work</span>
+          </div>
+          <p class="about__caption">That’s me — building from Bangladesh, working worldwide.</p>
+        </div>
+
+        <div class="about__body">
+          <p class="eyebrow" data-reveal><span>01</span> About</p>
+          <h2 class="display" data-reveal style="--d: 60ms">
+            A developer's mind,<br>a <em>creator's eye.</em>
+          </h2>
+          <p data-reveal style="--d: 120ms">
+            I'm MD Safiqul Islam — a passionate Web &amp; App Developer and multi-skilled
+            digital creator from Bangladesh. Since 2023 I've been exploring technology and
+            digital creativity through freelancing and personal projects.
+          </p>
+          <p data-reveal style="--d: 170ms">
+            I enjoy building websites, Android applications, games, creative designs and
+            innovative digital solutions. My interests span web and app development, AI
+            technologies, automation, cybersecurity, graphic design, animation, video
+            editing and digital marketing.
+          </p>
+          <p data-reveal style="--d: 200ms">
+            I believe in continuous learning, creativity and innovation — and in turning
+            ideas into reality, one project at a time.
+          </p>
+
+          <dl class="facts" data-reveal style="--d: 240ms">
+            <div><dt>Based in</dt><dd>Bangladesh</dd></div>
+            <div><dt>Building since</dt><dd>2023 · freelance &amp; personal projects</dd></div>
+            <div><dt>Focus</dt><dd>Development, design &amp; AI</dd></div>
+            <div><dt>Open to</dt><dd>Freelance &amp; collaborations</dd></div>
+          </dl>
+
+          <div class="about__links" data-reveal style="--d: 280ms">
+            <a class="btn btn--cv" href="assets/resume.pdf" download>
+              <span class="btn__icon btn__icon--cv" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+              </span>
+              Download CV
+            </a>
+            <a class="btn btn--ghost" href="#skills">
+              See my skills
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap values" data-reveal>
+        <article class="value">
+          <span>Mission</span>
+          <p>To create useful, creative and innovative digital solutions.</p>
+        </article>
+        <article class="value">
+          <span>Vision</span>
+          <p>To grow as a skilled technology professional and make a positive impact through technology.</p>
+        </article>
+        <article class="value">
+          <span>Motto</span>
+          <p class="value__motto">Learn • Create • Innovate • Grow</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WHAT I BUILD ============ -->
+    <section class="section build" id="build">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow" data-reveal><span>02</span> What I build</p>
+            <h2 class="display" data-reveal style="--d: 60ms">From idea to <em>launch.</em></h2>
+          </div>
+          <p class="section__lead" data-reveal style="--d: 120ms">
+            I work across code, interface and motion — so a project can go from a rough
+            idea to something real without passing through five different people.
+          </p>
+        </div>
+
+        <div class="build__grid">
+          <article class="build-card" data-reveal>
+            <span class="build-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.6 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.6-3.8-9S9.5 5.5 12 3z"/></svg>
+            </span>
+            <h3>Websites &amp; Web Apps</h3>
+            <p>Fast, responsive websites and web applications built with clean HTML, CSS and JavaScript.</p>
+            <ul class="tags">
+              <li>Landing pages</li><li>Portfolios</li><li>Web apps</li>
+            </ul>
+          </article>
+
+          <article class="build-card" data-reveal style="--d: 60ms">
+            <span class="build-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg>
+            </span>
+            <h3>Android Apps</h3>
+            <p>Practical Android applications — from the first interface sketch to a working, tested build.</p>
+            <ul class="tags">
+              <li>App UI</li><li>Features</li><li>Testing</li>
+            </ul>
+          </article>
+
+          <article class="build-card" data-reveal style="--d: 120ms">
+            <span class="build-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 10v5M4.5 12.5h5M16 11.5h.01M18.5 14h.01"/></svg>
+            </span>
+            <h3>Games</h3>
+            <p>2D games and interactive experiences with a focus on feel, pacing and replay value.</p>
+            <ul class="tags">
+              <li>Gameplay</li><li>Levels</li><li>Polish</li>
+            </ul>
+          </article>
+
+          <article class="build-card" data-reveal style="--d: 60ms">
+            <span class="build-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+            </span>
+            <h3>UI/UX &amp; Graphics</h3>
+            <p>Interfaces, brand visuals and social creatives that look intentional and are easy to use.</p>
+            <ul class="tags">
+              <li>UI design</li><li>Posters</li><li>Social kits</li>
+            </ul>
+          </article>
+
+          <article class="build-card" data-reveal style="--d: 120ms">
+            <span class="build-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M10 8l4 2.5-4 2.5V8zM8 21h8"/></svg>
+            </span>
+            <h3>Video &amp; Motion</h3>
+            <p>Edits, 2D animation and motion graphics that make ideas move — and keep attention.</p>
+            <ul class="tags">
+              <li>Video editing</li><li>2D animation</li><li>Motion</li>
+            </ul>
+          </article>
+
+          <article class="build-card" data-reveal style="--d: 180ms">
+            <span class="build-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/><path d="M18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9L18 14z"/></svg>
+            </span>
+            <h3>AI &amp; Automation</h3>
+            <p>AI-assisted workflows, prompt systems and small automations that save time and unlock ideas.</p>
+            <ul class="tags">
+              <li>Prompting</li><li>Workflows</li><li>Scripts</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="build__note" data-reveal>
+          Have something different in mind? I like a challenge — <a href="#contact">tell me about it</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section skills" id="skills">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow" data-reveal><span>03</span> Toolkit</p>
+            <h2 class="display" data-reveal style="--d: 60ms">Skills &amp; tools</h2>
+          </div>
+          <p class="section__lead" data-reveal style="--d: 120ms">
+            A broad, practical skill set built through self-learning and real projects —
+            from the first line of HTML to the final export.
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <article class="skill" data-reveal>
+            <h3><span>01</span> Development</h3>
+            <ul class="tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              <li>Web Development</li><li>Android App Development</li><li>Game Development</li>
+            </ul>
+          </article>
+
+          <article class="skill" data-reveal style="--d: 70ms">
+            <h3><span>02</span> Design &amp; creativity</h3>
+            <ul class="tags">
+              <li>UI/UX Design</li><li>Graphic Design</li><li>Photo Editing</li>
+              <li>Video Editing</li><li>2D Animation</li><li>Motion Graphics</li>
+            </ul>
+          </article>
+
+          <article class="skill" data-reveal style="--d: 140ms">
+            <h3><span>03</span> Technology &amp; digital</h3>
+            <ul class="tags">
+              <li>AI Tools</li><li>Prompt Engineering</li><li>Automation</li>
+              <li>Cybersecurity</li><li>Digital Marketing</li><li>Data Entry</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="skills__now" data-reveal>
+          <span aria-hidden="true">✳</span> Currently exploring: AI automation, cybersecurity and advanced JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow" data-reveal><span>04</span> Process</p>
+            <h2 class="display" data-reveal style="--d: 60ms">How I work</h2>
+          </div>
+          <p class="section__lead" data-reveal style="--d: 120ms">
+            Simple, transparent and built around your deadline — not mine.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num">01</span>
+            <h3>Understand</h3>
+            <p>We talk about the goal, the audience and what a successful result looks like.</p>
+          </li>
+          <li class="step" data-reveal style="--d: 60ms">
+            <span class="step__num">02</span>
+            <h3>Plan</h3>
+            <p>I map the pages, features and tools, then agree on a clear scope and timeline.</p>
+          </li>
+          <li class="step" data-reveal style="--d: 120ms">
+            <span class="step__num">03</span>
+            <h3>Build</h3>
+            <p>Design and development in focused rounds — you see progress as it happens.</p>
+          </li>
+          <li class="step" data-reveal style="--d: 180ms">
+            <span class="step__num">04</span>
+            <h3>Launch</h3>
+            <p>Testing, handover and a short support window after the site or app goes live.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="section experience" id="journey">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow" data-reveal><span>05</span> Journey</p>
+            <h2 class="display" data-reveal style="--d: 60ms">Building since 2023</h2>
+          </div>
+          <p class="section__lead" data-reveal style="--d: 120ms">
+            Still early, still curious — and that's exactly the point.
+          </p>
+        </div>
+
+        <article class="journey" data-reveal>
+          <div class="journey__main">
+            <span class="journey__years">2023 — Present</span>
+            <h3>Freelance Web &amp; App Developer</h3>
+            <p>
+              Since 2023 I've been exploring technology and digital creativity through
+              freelancing and personal projects — building websites, Android applications
+              and games, while developing my skills in UI/UX, graphic design, motion and
+              video. Every project is a chance to learn something new and make the next
+              one a little better.
+            </p>
+            <ul class="tags">
+              <li>Web development</li><li>Android apps</li><li>Games</li>
+              <li>UI/UX</li><li>Motion &amp; video</li><li>AI &amp; automation</li>
+            </ul>
+          </div>
+          <div class="journey__side">
+            <span class="journey__label">Right now</span>
+            <ul class="journey__list">
+              <li><span>→</span> Open to freelance projects</li>
+              <li><span>→</span> Learning cybersecurity &amp; automation</li>
+              <li><span>→</span> Improving advanced JavaScript</li>
+            </ul>
+            <a class="link-arrow" href="#contact">Work with me <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact__grid">
+        <div class="contact__intro">
+          <p class="eyebrow" data-reveal><span>06</span> Contact</p>
+          <h2 class="display display--xl" data-reveal style="--d: 60ms">
+            Have an idea? <em>Let's build it.</em>
+          </h2>
+          <p class="contact__lead" data-reveal style="--d: 120ms">
+            Tell me what you want to make, who it's for and when you need it.
+            I usually reply within a day.
+          </p>
+
+          <div class="contact__direct" data-reveal style="--d: 180ms">
+            <span>Email</span>
+            <div class="contact__email-row">
+              <a href="mailto:mdsafiqulislam387@gmail.com">mdsafiqulislam387@gmail.com</a>
+              <button type="button" class="copy-btn" id="copy-email" data-email="mdsafiqulislam387@gmail.com" aria-label="Copy email address">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                <span>Copy</span>
+              </button>
+            </div>
+            <span class="contact__phone-label">Phone</span>
+            <a class="contact__phone" href="tel:+8809638944108">+880&nbsp;9638&nbsp;944&nbsp;108</a>
+          </div>
+
+          <div class="contact__meta" data-reveal style="--d: 240ms">
+            <p><span>Location</span><strong>Bangladesh</strong></p>
+            <p><span>Local time</span><strong><span data-clock>--:--</span> (GMT+6)</strong></p>
+            <p><span>Status</span><strong class="is-open">Open to work</strong></p>
+          </div>
+
+          <div class="socials socials--lg socials--pills" data-reveal style="--d: 300ms">
+            <a class="social-pill social-pill--fb" href="https://www.facebook.com/muhammadsafiqulislamriyad" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+              <span>Facebook</span>
+            </a>
+            <a class="social-pill social-pill--ig" href="https://www.instagram.com/muhammadsafiqulislamriyad" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="social-pill social-pill--x" href="https://x.com/sksafik2486" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 4h2.8l-6.1 7 7.2 9h-5.6l-4.4-5.7L6.7 20H3.9l6.5-7.4L3.5 4h5.8l4 5.2L17.8 4zm-1 14.3h1.6L8.4 5.6H6.7l10.1 12.7z"/></svg>
+              <span>X</span>
+            </a>
+            <a class="social-pill social-pill--tg" href="https://t.me/sksafik" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5 3.5 11.8c-.7.3-.7 1.3 0 1.5l4.4 1.5 1.7 5c.2.6 1 .7 1.4.2l2.4-2.5 4.4 3.2c.6.4 1.4.1 1.6-.6L22 6.2c.2-.9-.2-1.5-1-1.2z"/></svg>
+              <span>Telegram</span>
+            </a>
+            <a class="social-pill social-pill--yt" href="https://www.youtube.com/@MdSafiqulIslam-t6b" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5 3-5 3z"/></svg>
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap" data-reveal style="--d: 140ms">
+          <form class="form" id="contact-form" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name" aria-describedby="error-name" required>
+                <p class="field__error" id="error-name" hidden>Please add your name.</p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" aria-describedby="error-email" required>
+                <p class="field__error" id="error-email" hidden>Please add a valid email.</p>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="type">Project type</label>
+                <select id="type" name="type">
+                  <option>Website / Web app</option>
+                  <option>Android app</option>
+                  <option>Game</option>
+                  <option>UI/UX &amp; graphics</option>
+                  <option>Video &amp; motion</option>
+                  <option>AI &amp; automation</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="budget">Budget range</label>
+                <select id="budget" name="budget">
+                  <option selected>Let's discuss</option>
+                  <option>Under $100</option>
+                  <option>$100 — $500</option>
+                  <option>$500 — $1,500</option>
+                  <option>$1,500+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="message">About the project</label>
+              <textarea id="message" name="message" rows="5" placeholder="What do you want to build, who is it for, and when do you need it?" aria-describedby="error-message" required></textarea>
+              <p class="field__error" id="error-message" hidden>Tell me a little about the project.</p>
+            </div>
+
+            <div class="hp" aria-hidden="true">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="btn btn--primary btn--wide" type="submit">
+              Send message
+              <span class="btn__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </button>
+
+            <p class="form__note" id="form-note" role="status">
+              No spam — just a reply from me.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <a class="brand brand--lg" href="#top" aria-label="Back to top">
+          <span class="brand__mark" aria-hidden="true">SI</span>
+          <span class="brand__text">MD Safiqul Islam<small>Web &amp; App Developer</small></span>
+        </a>
+        <p class="footer__motto">Learn • Create • Innovate • Grow</p>
+        <a class="footer__top-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> MD Safiqul Islam. Built in Bangladesh.</p>
+        <p class="footer__note">Plain HTML/CSS/JS. No analytics, no cookies.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

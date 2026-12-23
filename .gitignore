@@ -1,0 +1,6 @@
+# HopWeb local database / editor files (do NOT upload to GitHub)
+.hopweb/
+
+# OS junk
+.DS_Store
+Thumbs.db
